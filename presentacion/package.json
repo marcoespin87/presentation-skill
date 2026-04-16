@@ -1,0 +1,19 @@
+{
+  "name": "presentacion",
+  "version": "1.0.0",
+  "description": "> Enterprise-grade distributed payment simulation system built on Java 17 + Spring Boot 3.x with event-driven architecture, PCI-DSS compliance patterns, and real-time fraud scoring.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-icons": "^5.6.0",
+    "sharp": "^0.34.5"
+  }
+}
