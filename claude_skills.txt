@@ -1,0 +1,21 @@
+¿Qué son los Claude Skills? (0:20 - 2:33)
+Son instrucciones empaquetadas que Claude puede acceder cuando el contexto de la conversación lo requiere. El objetivo principal es mejorar la calidad de las respuestas mediante instrucciones claras, evitando tener que copiar y pegar prompts manualmente cada vez.
+
+Funcionamiento Técnico (2:33 - 8:25)
+La estructura es simple: una carpeta con un archivo skill.md que contiene:
+
+Metadatos: Nombre (máx. 64 caracteres) y descripción (máx. 1024 caracteres). Esto es lo único que entra en el contexto inicial.
+Cuerpo: Instrucciones detalladas (hasta 5,000 tokens) que solo se cargan si la habilidad es invocada.
+Además, los skills permiten:
+
+Organización jerárquica: Incluir archivos de texto adicionales (ej. metodologías de investigación) y carpetas con scripts (Python/Bash) que Claude puede ejecutar directamente.
+Progresive Disclosure (Divulgación Progresiva) (8:25 - 9:47)
+Esta es la clave para la eficiencia de los skills. Anthropic utiliza este concepto para inyectar información solo cuando se necesita, evitando saturar la ventana de contexto. Hay tres niveles:
+
+Metadatos: Cargados al iniciar (muy ligeros).
+Cuerpo del archivo: Cargado al invocar la habilidad.
+Archivos/Scripts extra: Cargados bajo demanda si el cuerpo de la habilidad los referencia.
+Skills vs. MCP vs. Subagentes (9:47 - 15:11)
+Skills: Son específicos de Claude, diseñados para enseñar comportamientos y flujos de trabajo personalizados con una gestión de contexto muy eficiente.
+MCP (Model Context Protocol): Es un estándar abierto universal para conectar LLMs con aplicaciones externas. Es ideal para integraciones complejas (como conectar con Notion o bases de datos).
+Subagentes: Son agentes especializados dentro de Claude Code que tienen su propia ventana de contexto independiente, ideales para tareas aisladas (como investigar una librería técnica) sin ensuciar la sesión principal.
